@@ -1,0 +1,6 @@
+{
+  "name": "Minimalist Portfolio",
+  "description": "A responsive, uncompromisingly clean, and minimalist portfolio layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
